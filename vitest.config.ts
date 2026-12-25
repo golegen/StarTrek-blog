@@ -2,12 +2,12 @@ import path from "node:path";
 import { cloudflareTest, readD1Migrations } from "@cloudflare/vitest-plugin";
 import { loadEnv } from "vite";
 import { defineConfig } from "vitest/config";
-import packageJson from "./package.json";
+import packageJson from "./package.json" with { type: "json" };
 import { routedFirstSegmentsPlugin } from "./scripts/vite-routed-segments.ts";
 import { themeFixturePlugin } from "./scripts/vite-theme-fixture.ts";
 
 export default defineConfig(async () => {
-  const migrationsPath = path.join(__dirname, "migrations");
+  const migrationsPath = path.join(import.meta.dirname, "migrations");
   const migrations = await readD1Migrations(migrationsPath);
 
   return {
@@ -42,7 +42,7 @@ export default defineConfig(async () => {
       tsconfigPaths: true,
       alias: {
         "@tanstack/react-start/server-entry": path.join(
-          __dirname,
+          import.meta.dirname,
           "./tests/mocks/tanstack-start-mock.ts",
         ),
       },

@@ -6,7 +6,7 @@ import { devtools } from "@tanstack/devtools-vite";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import viteReact from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
-import packageJson from "./package.json";
+import packageJson from "./package.json" with { type: "json" };
 import { paraglideOptions } from "./scripts/paraglide-options.ts";
 import { devAdminSessionPlugin } from "./scripts/vite-dev-admin-session.ts";
 import { agentSkillZipPlugin } from "./scripts/vite-agent-skill-zip.ts";
@@ -50,7 +50,7 @@ const config = defineConfig({
   resolve: {
     tsconfigPaths: true,
     alias: {
-      "@": path.resolve(__dirname, "./src"),
+      "@": path.resolve(import.meta.dirname, "./src"),
     },
   },
   plugins: [
@@ -69,7 +69,10 @@ const config = defineConfig({
     agentSkillZipPlugin(),
     tailwindcss(),
     devtools(),
-    tanstackStart(),
+    tanstackStart({
+      // Route files only; colocated `*.test.ts` next to routes are specs.
+      router: { routeFileIgnorePattern: "\\.test\\.tsx?$" },
+    }),
     viteReact(),
   ],
 });

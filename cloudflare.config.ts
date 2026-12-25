@@ -9,7 +9,9 @@ import * as entrypoint from "./src/server" with { type: "cf-worker" };
 // `bun dev`, tests and CI working without any Cloudflare resources. The fixed
 // UUID is what `bun db:migrate:local` targets, so it must stay a valid D1 id.
 const env = process.env;
-const workerName = env.WORKER_NAME?.trim() || "worker-name-placeholder";
+// The fallback must still name a real Worker: a deploy reads the name from the
+// built config, so a placeholder there fails the run instead of defaulting.
+const workerName = env.WORKER_NAME?.trim() || "startrek-blog";
 const queueName = env.QUEUE_NAME?.trim() || "queue-name-placeholder";
 const bucketName = env.BUCKET_NAME?.trim() || "bucket-name-placeholder";
 const d1DatabaseId =
