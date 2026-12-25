@@ -162,7 +162,7 @@ export async function sendWebhookRequest(
   const response = await fetch(request.url, {
     method: "POST",
     signal: AbortSignal.timeout(10_000),
-    headers: { "User-Agent": "flare-stack-blog/webhook", ...request.headers },
+    headers: { "User-Agent": "StarTrek-blog/webhook", ...request.headers },
     body: request.body,
   });
 

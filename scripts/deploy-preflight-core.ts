@@ -51,7 +51,7 @@ export const MAX_DEPLOYMENTS_WALKED = 10;
 export const ACK_VARIABLE = "UPGRADE_ACK";
 
 /** The deployment guide's section on crossing a major. */
-export const UPGRADE_GUIDE_URL = `https://github.com/du2333/flare-stack-blog/blob/main/docs/deployment.md#${encodeURIComponent("跨大版本升级")}`;
+export const UPGRADE_GUIDE_URL = `https://github.com/the-shop/mitnc/blob/main/docs/deployment.md#${encodeURIComponent("跨大版本升级")}`;
 
 const BUILD_VARIABLES_PLACE = "Worker 的 Settings → Builds → Build variables";
 const SECRETS_PLACE = "Worker 的 Settings → Runtime variables and secrets";

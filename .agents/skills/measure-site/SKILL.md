@@ -13,7 +13,7 @@ A local dev server is not a deployment: it ships unminified modules and no compr
 
 ## Setup, once
 
-The rehearsal Worker, its fork and the Cloudflare account are the maintainer's. `bun scripts/rehearse-deploy.ts` without settings prints what to set (environment variables or `~/.config/flare-stack-blog/rehearsal.toml`). If they are not set, ask the user for the rehearsal site's address and measure that, deploying nothing.
+The rehearsal Worker, its fork and the Cloudflare account are the maintainer's. `bun scripts/rehearse-deploy.ts` without settings prints what to set (environment variables or `~/.config/StarTrek-blog/rehearsal.toml`). If they are not set, ask the user for the rehearsal site's address and measure that, deploying nothing.
 
 Lighthouse is fetched by `bunx` at the version the script pins. Chromium is Playwright's headless shell; `measure-site` prints the install command when it is missing.
 

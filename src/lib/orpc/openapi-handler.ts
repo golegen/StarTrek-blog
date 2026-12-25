@@ -75,7 +75,7 @@ A Moment is a short public post with no title, slug, category, tag, draft or his
 
 ## Agent Skill
 
-This blog serves revision ${skillRevision.revision} of the \`flare-stack-blog\` Agent Skill at \`/agent-skill.zip\` on the site origin, a public file. A copy of the Skill that states a lower revision, or none, is older than this blog: tell the human, and when they agree replace the copy with the zip's \`flare-stack-blog\` folder and read it again.
+This blog serves revision ${skillRevision.revision} of the \`StarTrek-blog\` Agent Skill at \`/agent-skill.zip\` on the site origin, a public file. A copy of the Skill that states a lower revision, or none, is older than this blog: tell the human, and when they agree replace the copy with the zip's \`StarTrek-blog\` folder and read it again.
 
 ## Errors
 
@@ -114,13 +114,13 @@ export const openAPIHandler = new StrictOpenAPIHandler(router, {
   plugins: [
     new OpenAPIDocumentPlugin<ApiContext>({
       schemaConverters: [schemaConverter],
-      docsTitle: "Flare Stack Blog API",
+      docsTitle: "StarTrek Blog API",
       generateOptions: {
         // The admin UI calls these through the same routes; an agent cannot.
         filter: ({ contract }) => !isBrowserSessionOnly(contract),
         commonSchemas: OPENAPI_COMPONENTS,
         info: {
-          title: "Flare Stack Blog API",
+          title: "StarTrek Blog API",
           version: __APP_VERSION__,
           description: API_DESCRIPTION,
         },

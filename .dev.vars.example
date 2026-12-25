@@ -4,7 +4,7 @@
 
 # --- 必填 ---
 BETTER_AUTH_SECRET=your-secret-key-run-openssl-rand-hex-32
-BETTER_AUTH_URL=http://localhost:3000
+BETTER_AUTH_URL=http://localhost:3010
 GITHUB_CLIENT_ID=your-github-client-id
 GITHUB_CLIENT_SECRET=your-github-client-secret
 DOMAIN=blog.example.com

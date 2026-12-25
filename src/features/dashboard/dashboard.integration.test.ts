@@ -746,7 +746,7 @@ describe("Dashboard overview", () => {
       JSON.stringify({
         latestVersion: "v99.0.0",
         releaseUrl:
-          "https://github.com/du2333/flare-stack-blog/releases/tag/v99.0.0",
+          "https://github.com/the-shop/mitnc/releases/tag/v99.0.0",
         notesAvailable: false,
         notesSince: __APP_VERSION__,
         entries: [],
@@ -756,7 +756,7 @@ describe("Dashboard overview", () => {
     expect(overview.update).toEqual({
       latestVersion: "v99.0.0",
       releaseUrl:
-        "https://github.com/du2333/flare-stack-blog/releases/tag/v99.0.0",
+        "https://github.com/the-shop/mitnc/releases/tag/v99.0.0",
     });
 
     await kvStore.put(
@@ -764,7 +764,7 @@ describe("Dashboard overview", () => {
       VERSION_CACHE_KEYS.latestRelease,
       JSON.stringify({
         latestVersion: `v${__APP_VERSION__}`,
-        releaseUrl: `https://github.com/du2333/flare-stack-blog/releases/tag/v${__APP_VERSION__}`,
+        releaseUrl: `https://github.com/the-shop/mitnc/releases/tag/v${__APP_VERSION__}`,
         notesAvailable: false,
         notesSince: __APP_VERSION__,
         entries: [],

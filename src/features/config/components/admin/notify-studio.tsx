@@ -419,7 +419,7 @@ const PROVIDER_COPY: Record<
 };
 
 const WEBHOOK_DOCS_URL =
-  "https://github.com/du2333/flare-stack-blog/blob/main/docs/webhook.md";
+  "https://github.com/the-shop/mitnc/blob/main/docs/webhook.md";
 
 const GENERIC_STARTER =
   '{"title": "{{title}}", "message": "{{message}}", "url": "{{url}}"}';

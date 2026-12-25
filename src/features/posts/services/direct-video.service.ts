@@ -18,7 +18,7 @@ const TIMEOUT_MS = 8_000;
 const MAX_REDIRECTS = 3;
 /** Pages put their meta tags in the head, well inside this. */
 const MAX_PAGE_BYTES = 512 * 1024;
-const USER_AGENT = "flare-stack-blog";
+const USER_AGENT = "StarTrek-blog";
 const REDIRECT_STATUSES = new Set([301, 302, 303, 307, 308]);
 
 const VIDEO_KEYS = ["og:video:secure_url", "og:video:url", "og:video"];

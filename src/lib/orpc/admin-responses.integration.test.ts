@@ -192,7 +192,7 @@ describe("config and maintenance", () => {
         new Response(null, {
           status: 302,
           headers: {
-            location: "/du2333/flare-stack-blog/releases/tag/v99.0.0",
+            location: "/the-shop/mitnc/releases/tag/v99.0.0",
           },
         }),
     );

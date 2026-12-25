@@ -5,7 +5,7 @@ import { type Zippable, zipSync } from "fflate";
 import type { Plugin } from "vite";
 
 /** The one Skill that is published to users; the others here are the repository's own. */
-export const AGENT_SKILL_NAME = "flare-stack-blog";
+export const AGENT_SKILL_NAME = "StarTrek-blog";
 /** Where the zip is served, in the build and under the dev server. */
 export const AGENT_SKILL_ZIP_PATH = "/agent-skill.zip";
 
@@ -68,7 +68,7 @@ export function agentSkillDigest(root: string): string {
 
 /**
  * Packs the Skill from the working tree (not from git, which holds only what is
- * committed) into a zip with a top-level `flare-stack-blog/` folder. Entries are
+ * committed) into a zip with a top-level `StarTrek-blog/` folder. Entries are
  * sorted and carry a fixed timestamp, so the same sources give the same bytes.
  */
 export function packAgentSkill(root: string): Uint8Array {

@@ -46,26 +46,26 @@ release-it runs the hooks in `.release-it.ts`. `before:init` runs `bun run i18n:
 
 The `release` and `release:beta` scripts set `HUSKY=0`, so the release's own commit and push run no git hook: its gates passed on the tree before the bump, and the `after:bump` check has held the release commit to the version in `package.json` and `upgrades.json`.
 
-Done when the command exits 0 and prints `Successfully released`. Check: `git log --oneline -1` is `chore: release v<next>`, `git tag -l v<next>` prints the tag, `git rev-parse HEAD origin/dev` prints one sha twice, and `gh release view v<next> -R du2333/flare-stack-blog` shows the release. If it stops partway, read which step stopped it; a rerun after the stamp was written passes the release check as "already stamped".
+Done when the command exits 0 and prints `Successfully released`. Check: `git log --oneline -1` is `chore: release v<next>`, `git tag -l v<next>` prints the tag, `git rev-parse HEAD origin/dev` prints one sha twice, and `gh release view v<next> -R the-shop/mitnc` shows the release. If it stops partway, read which step stopped it; a rerun after the stamp was written passes the release check as "already stamped".
 
 ## 6. A minor: Chinese notes
 
 For a patch, keep the generated notes and go to step 7. For a minor, replace the generated English notes of the GitHub Release with Chinese notes written for the blog's users. Keep a copy of the generated notes outside the repository first:
 
 ```sh
-gh release view v<next> -R du2333/flare-stack-blog --json body -q .body > <scratch>/notes-generated.md
+gh release view v<next> -R the-shop/mitnc --json body -q .body > <scratch>/notes-generated.md
 ```
 
-Take the format from `gh release view v3.14.0 -R du2333/flare-stack-blog` (and v3.13.0, or v3.1.0, the first one written this way):
+Take the format from `gh release view v3.14.0 -R the-shop/mitnc` (and v3.13.0, or v3.1.0, the first one written this way):
 
-- the heading `## [x.y.0](https://github.com/du2333/flare-stack-blog/compare/v<last>...v<next>) (<date>)`;
+- the heading `## [x.y.0](https://github.com/the-shop/mitnc/compare/v<last>...v<next>) (<date>)`;
 - `### 新功能` for what a reader or the Admin can now do, `### 问题修复` for fixes, `### 性能优化` when something got faster, and `### 说明` for what the owner needs to know;
-- one bullet per item, saying what changed for a reader or an Admin and not what the code does, ending with its commit links in the generated notes' form `([c7e0431](https://github.com/du2333/flare-stack-blog/commit/<full sha>))`; purely internal changes (refactors, tests, tooling) are left out;
+- one bullet per item, saying what changed for a reader or an Admin and not what the code does, ending with its commit links in the generated notes' form `([c7e0431](https://github.com/the-shop/mitnc/commit/<full sha>))`; purely internal changes (refactors, tests, tooling) are left out;
 - `说明` states whether there is a migration and whether there is new configuration, and anything a site owner will notice (as 3.14.0 does for the revisions that were not trimmed).
 
-Apply it with `gh release edit v<next> -R du2333/flare-stack-blog --notes-file <file>`.
+Apply it with `gh release edit v<next> -R the-shop/mitnc --notes-file <file>`.
 
-Done when `gh release view v<next> -R du2333/flare-stack-blog` shows the Chinese text.
+Done when `gh release view v<next> -R the-shop/mitnc` shows the Chinese text.
 
 ## 7. Fast-forward `main`
 

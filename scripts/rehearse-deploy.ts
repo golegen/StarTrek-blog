@@ -10,7 +10,7 @@
  * Any step that goes wrong ends the run with a message and exit code 1.
  *
  * Nothing about the infrastructure lives in the repo. Settings come from
- * environment variables or ~/.config/flare-stack-blog/rehearsal.toml:
+ * environment variables or ~/.config/StarTrek-blog/rehearsal.toml:
  *
  *   fork       REHEARSAL_FORK        owner/repo of the fork the Worker builds
  *   worker     REHEARSAL_WORKER      the Worker's script tag
@@ -136,7 +136,7 @@ function readSettings(): Settings {
   const file = path.join(
     homedir(),
     ".config",
-    "flare-stack-blog",
+    "StarTrek-blog",
     "rehearsal.toml",
   );
   let values: Record<string, string> = {};

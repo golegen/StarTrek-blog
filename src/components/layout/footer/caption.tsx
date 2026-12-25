@@ -58,12 +58,12 @@ export function FooterCaption() {
           </a>{" "}
           &{" "}
           <a
-            href="https://github.com/du2333/flare-stack-blog"
+            href="https://github.com/the-shop/mitnc"
             target="_blank"
             rel="noreferrer"
             className="fuwari-expand-animation rounded-md px-1 -m-1 font-medium hover:text-(--theme-accent) text-(--theme-accent)"
           >
-            Flare Stack Blog
+            StarTrek Blog
           </a>
         </div>
       </div>

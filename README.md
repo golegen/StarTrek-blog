@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="docs/assets/flare-stack-blog-logo.png" alt="Flare Stack Blog Logo" width="144">
+<img src="docs/assets/StarTrek-blog-logo.png" alt="StarTrek Blog Logo" width="144">
 
-# Flare Stack Blog
+# StarTrek Blog
 
 基于 **Cloudflare 边缘生态**打造的高性能全栈博客与 CMS 系统<br>
 利用 Workers、D1、R2、KV 与 Queues 实现真正的全 Serverless 架构
 
-[![License](https://img.shields.io/github/license/du2333/flare-stack-blog?style=flat-square)](https://github.com/du2333/flare-stack-blog/blob/main/LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/du2333/flare-stack-blog?style=flat-square)](https://github.com/du2333/flare-stack-blog/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/du2333/flare-stack-blog?style=flat-square)](https://github.com/du2333/flare-stack-blog/network/members)
+[![License](https://img.shields.io/github/license/the-shop/mitnc?style=flat-square)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/the-shop/mitnc?style=flat-square)](https://github.com/the-shop/mitnc/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/the-shop/mitnc?style=flat-square)](https://github.com/the-shop/mitnc/network/members)
 [![React](https://img.shields.io/badge/React-19-blue?logo=react&style=flat-square)](https://react.dev)
 [![TanStack Start](https://img.shields.io/badge/TanStack%20Start-black?logo=tanstack&style=flat-square)](https://tanstack.com/start)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.0-38B2AC?logo=tailwind-css&style=flat-square)](https://tailwindcss.com)
@@ -20,7 +20,7 @@
 
 ---
 
-Flare Stack Blog 是一个深度拥抱 Cloudflare 生态的开源独立博客系统。前端基于 React 19 和 TanStack 现代全栈框架构建，内置经典、名片、沉浸、侧栏四套主题，其中经典主题承袭清新简约的 [Fuwari](https://github.com/saicaca/fuwari) 视觉风格；后端完全运行于 Cloudflare Workers 边缘网络，搭配 D1、R2、KV 与异步队列，无需传统服务器即可享受极速的全球访问体验与近乎零成本的运维。
+StarTrek Blog 是一个深度拥抱 Cloudflare 生态的开源独立博客系统。前端基于 React 19 和 TanStack 现代全栈框架构建，内置经典、名片、沉浸、侧栏四套主题，其中经典主题承袭清新简约的 [Fuwari](https://github.com/saicaca/fuwari) 视觉风格；后端完全运行于 Cloudflare Workers 边缘网络，搭配 D1、R2、KV 与异步队列，无需传统服务器即可享受极速的全球访问体验与近乎零成本的运维。
 
 > [!NOTE]
 > 本项目专为 Cloudflare Workers 边缘运行时设计。
@@ -107,8 +107,8 @@ Flare Stack Blog 是一个深度拥抱 Cloudflare 生态的开源独立博客系
 
 ```bash
 # 克隆仓库并安装依赖
-git clone https://github.com/du2333/flare-stack-blog.git
-cd flare-stack-blog
+git clone https://github.com/the-shop/mitnc.git
+cd StarTrek-blog
 bun install
 
 # 复制本地配置文件模板
@@ -154,4 +154,4 @@ bun dev
 
 ## 开源协议
 
-本项目采用 [GPL-3.0](https://github.com/du2333/flare-stack-blog/blob/main/LICENSE) 协议开源。
+本项目采用 [BY-NC-SA-NOCLAUDE 1.0](https://github.com/deepprinciple/BY-NC-SA-NOCLAUDE) 协议开源。

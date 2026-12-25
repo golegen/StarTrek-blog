@@ -89,7 +89,7 @@ it("returns a video file as the address given", async () => {
   const [request] = requests;
   expect(request.init.redirect).toBe("manual");
   expect(request.init.signal).toBeInstanceOf(AbortSignal);
-  expect(request.headers.get("user-agent")).toBe("flare-stack-blog");
+  expect(request.headers.get("user-agent")).toBe("StarTrek-blog");
   expect(request.headers.get("cookie")).toBeNull();
   expect(request.headers.get("authorization")).toBeNull();
 });

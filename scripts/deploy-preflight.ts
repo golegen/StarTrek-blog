@@ -260,7 +260,7 @@ try {
 } catch (error) {
   // A bug here must still read as a sentence in the build log.
   exit(
-    `部署前检查未通过，构建已停止：检查程序出错：${error instanceof Error ? error.message : String(error)}。请把这段日志反馈到 https://github.com/du2333/flare-stack-blog/issues 。`,
+    `部署前检查未通过，构建已停止：检查程序出错：${error instanceof Error ? error.message : String(error)}。请把这段日志反馈到 https://github.com/the-shop/mitnc/issues 。`,
     1,
   );
 }

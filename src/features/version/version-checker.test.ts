@@ -58,7 +58,7 @@ function createVersionContext() {
 function release(version: string) {
   return {
     version,
-    releaseUrl: `https://github.com/du2333/flare-stack-blog/releases/tag/${version}`,
+    releaseUrl: `https://github.com/the-shop/mitnc/releases/tag/${version}`,
   };
 }
 
@@ -122,7 +122,7 @@ describe("version checker: sources", () => {
       currentVersion: "3.11.0",
       hasUpdate: true,
       releaseUrl:
-        "https://github.com/du2333/flare-stack-blog/releases/tag/v3.12.0",
+        "https://github.com/the-shop/mitnc/releases/tag/v3.12.0",
       level: "minor",
       entries: [
         { version: "3.11.1", summary: "Notes for 3.11.1." },
@@ -479,7 +479,7 @@ describe("version checker: cache", () => {
     expect(JSON.parse(values.get(CACHE_KEY) ?? "")).toEqual({
       latestVersion: "v3.12.0",
       releaseUrl:
-        "https://github.com/du2333/flare-stack-blog/releases/tag/v3.12.0",
+        "https://github.com/the-shop/mitnc/releases/tag/v3.12.0",
       notesAvailable: true,
       notesSince: "3.11.0",
       entries: [{ version: "3.12.0", summary: "Notes for 3.12.0." }],
@@ -634,7 +634,7 @@ describe("version checker: cache", () => {
 
 describe("upgradesFileUrl", () => {
   const UPSTREAM =
-    "https://raw.githubusercontent.com/du2333/flare-stack-blog/main/upgrades.json";
+    "https://raw.githubusercontent.com/the-shop/mitnc/main/upgrades.json";
 
   it("defaults to upstream main", () => {
     expect(upgradesFileUrl(undefined)).toBe(UPSTREAM);
@@ -757,7 +757,7 @@ describe("readUpgradesFileFromUrl", () => {
 
 describe("fetchLatestReleaseFromReleasePage", () => {
   const RELEASE_PAGE =
-    "https://github.com/du2333/flare-stack-blog/releases/latest";
+    "https://github.com/the-shop/mitnc/releases/latest";
 
   function redirectTo(location: string) {
     return vi.fn(
@@ -766,8 +766,8 @@ describe("fetchLatestReleaseFromReleasePage", () => {
   }
 
   it.each([
-    "https://github.com/du2333/flare-stack-blog/releases/tag/v3.1.2",
-    "/du2333/flare-stack-blog/releases/tag/v3.1.2",
+    "https://github.com/the-shop/mitnc/releases/tag/v3.1.2",
+    "/the-shop/mitnc/releases/tag/v3.1.2",
   ])("reads the latest tag from a redirect to %s", async (location) => {
     const fetcher = redirectTo(location);
 
@@ -782,13 +782,13 @@ describe("fetchLatestReleaseFromReleasePage", () => {
   });
 
   it.each([
-    "http://github.com/du2333/flare-stack-blog/releases/tag/v3.1.2",
-    "https://github.com.evil.test/du2333/flare-stack-blog/releases/tag/v3.1.2",
-    "https://evil.test/du2333/flare-stack-blog/releases/tag/v3.1.2",
-    "//evil.test/du2333/flare-stack-blog/releases/tag/v3.1.2",
+    "http://github.com/the-shop/mitnc/releases/tag/v3.1.2",
+    "https://github.com.evil.test/the-shop/mitnc/releases/tag/v3.1.2",
+    "https://evil.test/the-shop/mitnc/releases/tag/v3.1.2",
+    "//evil.test/the-shop/mitnc/releases/tag/v3.1.2",
     "https://github.com/someone/else/releases/tag/v3.1.2",
-    "https://github.com/du2333/flare-stack-blog/releases/tag/v3.1.2/x",
-    "https://github.com/du2333/flare-stack-blog/releases/tag/nightly",
+    "https://github.com/the-shop/mitnc/releases/tag/v3.1.2/x",
+    "https://github.com/the-shop/mitnc/releases/tag/nightly",
     "javascript:alert(1)",
   ])("refuses a redirect to %s", async (location) => {
     await expect(
@@ -800,7 +800,7 @@ describe("fetchLatestReleaseFromReleasePage", () => {
     await expect(
       fetchLatestReleaseFromReleasePage(
         redirectTo(
-          "https://u:p@github.com/du2333/flare-stack-blog/releases/tag/v3.1.2?x=1#y",
+          "https://u:p@github.com/the-shop/mitnc/releases/tag/v3.1.2?x=1#y",
         ),
       ),
     ).resolves.toEqual(release("v3.1.2"));
@@ -886,7 +886,7 @@ describe("the deployed checker", () => {
     });
     expect(fetch).toHaveBeenCalledOnce();
     expect(fetch).toHaveBeenCalledWith(
-      "https://raw.githubusercontent.com/du2333/flare-stack-blog/main/upgrades.json",
+      "https://raw.githubusercontent.com/the-shop/mitnc/main/upgrades.json",
       expect.anything(),
     );
   });

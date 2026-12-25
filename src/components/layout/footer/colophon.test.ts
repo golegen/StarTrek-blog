@@ -65,7 +65,7 @@ describe("the footer as a colophon", () => {
     expect(linksTo(host, "/")).toEqual([]);
     expect(host.textContent).not.toContain(m.footer_powered_by());
     expect(host.textContent).not.toContain("Tanstack Start");
-    expect(host.textContent).not.toContain("Flare Stack Blog");
+    expect(host.textContent).not.toContain("StarTrek Blog");
   });
 
   // One line where it fits; where it does not, the copyright wraps under

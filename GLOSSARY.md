@@ -1,6 +1,6 @@
-# Flare Stack Blog
+# StarTrek Blog
 
-Flare Stack Blog is a Cloudflare Workers-native blog CMS for publishing posts and managing site content.
+StarTrek Blog is a Cloudflare Workers-native blog CMS for publishing posts and managing site content.
 
 ## Language
 
@@ -133,7 +133,7 @@ A secret an **Admin** issues so a caller can authenticate as that **Admin** on t
 _Avoid_: Token, bearer, service account, machine user, OAuth client
 
 **Agent Skill**:
-The instructions an AI agent installs so it can operate a Flare Stack Blog as an **Admin** over the HTTP API with an **API Key**. It is not part of the deployed CMS.
+The instructions an AI agent installs so it can operate a StarTrek Blog as an **Admin** over the HTTP API with an **API Key**. It is not part of the deployed CMS.
 _Avoid_: MCP, plugin, integration, 插件, 技能包
 
 **Pairing Code**:
@@ -161,7 +161,7 @@ The one configured external destination for admin **Notification Events**: a cha
 _Avoid_: Webhook, callback URL, push channel
 
 **Application Release**:
-A stable Flare Stack Blog release published by the official upstream project and identified by a `vMAJOR.MINOR.PATCH` version. Fork releases, prereleases, and unreleased commits are not **Application Releases**.
+A stable StarTrek Blog release published by the official upstream project and identified by a `vMAJOR.MINOR.PATCH` version. Fork releases, prereleases, and unreleased commits are not **Application Releases**.
 _Avoid_: Version, latest commit, prerelease
 
 **Running Application Release**:
@@ -275,7 +275,7 @@ _Avoid_: New commit, fork update
 
 ## Example dialogue
 
-> **Dev:** "When Flare Stack Blog publishes content, which parts become public?"
+> **Dev:** "When StarTrek Blog publishes content, which parts become public?"
 > **Domain expert:** "Only the published content surface becomes public; drafts and admin-only management state stay behind authenticated workflows."
 
 ## Flagged ambiguities

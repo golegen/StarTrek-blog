@@ -141,7 +141,7 @@ describe("the footer as a band", () => {
 
     expect(host.textContent).not.toContain(m.footer_powered_by());
     expect(host.textContent).not.toContain("Tanstack Start");
-    expect(host.textContent).not.toContain("Flare Stack Blog");
+    expect(host.textContent).not.toContain("StarTrek Blog");
   });
 
   it("keeps the feed and sitemap links at the end of their line when there is no note", async () => {

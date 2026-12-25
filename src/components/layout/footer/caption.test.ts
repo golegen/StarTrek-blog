@@ -17,14 +17,14 @@ describe("the footer as a caption", () => {
     const host = await renderFooter({ form: "caption" });
 
     expect(host.textContent).toBe(
-      `${COPYRIGHT} / RSS / Sitemap${m.footer_powered_by()} Tanstack Start & Flare Stack Blog`,
+      `${COPYRIGHT} / RSS / Sitemap${m.footer_powered_by()} Tanstack Start & StarTrek Blog`,
     );
     const links = within(host).getAllByRole("link");
     expect(links.map((link) => link.getAttribute("href"))).toEqual([
       "/rss.xml",
       "/sitemap.xml",
       "https://tanstack.com/start",
-      "https://github.com/du2333/flare-stack-blog",
+      "https://github.com/the-shop/mitnc",
     ]);
     expect(links.every(opensInNewTab)).toBe(true);
     // No band, no navigation, no brand: a rule, then the caption.

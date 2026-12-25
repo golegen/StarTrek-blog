@@ -23,17 +23,17 @@ describe("withAuthUrl", () => {
 describe("mainCheckoutOf", () => {
   it("is the first worktree entry", () => {
     const porcelain =
-      "worktree /repo\nHEAD abc\nbranch refs/heads/dev\n\nworktree /repo/.claude/worktrees/a\nHEAD def\n";
+      "worktree /repo\nHEAD abc\nbranch refs/heads/dev\n\nworktree /repo/.worktrees/a\nHEAD def\n";
     expect(mainCheckoutOf(porcelain)).toBe("/repo");
   });
 });
 
 describe("migrateLocalCommand", () => {
   it("runs the script of the worktree from the worktree, which it reads by relative path", () => {
-    expect(migrateLocalCommand("/repo/.claude/worktrees/a")).toEqual({
+    expect(migrateLocalCommand("/repo/.worktrees/a")).toEqual({
       command: "bun",
-      args: ["/repo/.claude/worktrees/a/scripts/migrate-local.ts"],
-      cwd: "/repo/.claude/worktrees/a",
+      args: ["/repo/.worktrees/a/scripts/migrate-local.ts"],
+      cwd: "/repo/.worktrees/a",
     });
   });
 });

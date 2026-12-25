@@ -96,7 +96,7 @@ beforeEach(async () => {
     CACHE,
     JSON.stringify({
       latestVersion: LATEST,
-      releaseUrl: `https://github.com/du2333/flare-stack-blog/releases/tag/${LATEST}`,
+      releaseUrl: `https://github.com/the-shop/mitnc/releases/tag/${LATEST}`,
       notesAvailable: true,
       notesSince: __APP_VERSION__,
       entries: [{ version: "99.0.0", summary: "A major step." }],

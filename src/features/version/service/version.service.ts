@@ -27,7 +27,7 @@ import {
   parseUpgradesFile,
 } from "@/lib/version/upgrades";
 
-const GITHUB_REPO = "du2333/flare-stack-blog";
+const GITHUB_REPO = "the-shop/mitnc";
 const DEFAULT_UPDATE_SOURCE_URL = `https://raw.githubusercontent.com/${GITHUB_REPO}/main/upgrades.json`;
 const RELEASE_CACHE_TTL = "6h";
 // An answer from the release page carries no notes; the file is tried again soon.
@@ -322,7 +322,7 @@ export async function readUpgradesFileFromUrl(
   fetcher: typeof fetch = fetch,
 ): Promise<unknown> {
   const response = await fetcher(url, {
-    headers: { "User-Agent": "flare-stack-blog" },
+    headers: { "User-Agent": "StarTrek-blog" },
     signal: AbortSignal.timeout(UPDATE_REQUEST_TIMEOUT),
   });
   // Redirects are followed; the address the body came from must still be https.
@@ -405,7 +405,7 @@ export async function fetchLatestReleaseFromReleasePage(
     {
       method: "HEAD",
       redirect: "manual",
-      headers: { "User-Agent": "flare-stack-blog" },
+      headers: { "User-Agent": "StarTrek-blog" },
       signal: AbortSignal.timeout(UPDATE_REQUEST_TIMEOUT),
     },
   );

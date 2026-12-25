@@ -21,14 +21,14 @@ const decoder = new TextDecoder();
 
 function skillTree(root: string, files: Record<string, string>) {
   for (const [name, content] of Object.entries(files)) {
-    const file = path.join(root, ".agents/skills/flare-stack-blog", name);
+    const file = path.join(root, ".agents/skills/StarTrek-blog", name);
     mkdirSync(path.dirname(file), { recursive: true });
     writeFileSync(file, content);
   }
 }
 
 describe("packAgentSkill", () => {
-  it("holds the published Skill's files under a top-level flare-stack-blog folder", () => {
+  it("holds the published Skill's files under a top-level StarTrek-blog folder", () => {
     const root = mkdtempSync(path.join(tmpdir(), "skill-zip-"));
     skillTree(root, {
       "SKILL.md": "# skill\n",
@@ -42,13 +42,13 @@ describe("packAgentSkill", () => {
 
     const entries = unzipSync(packAgentSkill(root));
     expect(Object.keys(entries)).toEqual([
-      "flare-stack-blog/",
-      "flare-stack-blog/SKILL.md",
-      "flare-stack-blog/references/",
-      "flare-stack-blog/references/a.md",
-      "flare-stack-blog/references/b.md",
+      "StarTrek-blog/",
+      "StarTrek-blog/SKILL.md",
+      "StarTrek-blog/references/",
+      "StarTrek-blog/references/a.md",
+      "StarTrek-blog/references/b.md",
     ]);
-    expect(decoder.decode(entries["flare-stack-blog/references/a.md"])).toBe(
+    expect(decoder.decode(entries["StarTrek-blog/references/a.md"])).toBe(
       "a",
     );
   });
@@ -65,7 +65,7 @@ describe("packAgentSkill", () => {
 
   it("matches the repository's Skill file by file", () => {
     const entries = unzipSync(packAgentSkill(repoRoot));
-    const dir = path.join(repoRoot, ".agents/skills/flare-stack-blog");
+    const dir = path.join(repoRoot, ".agents/skills/StarTrek-blog");
     const files = readdirSync(dir, { recursive: true, withFileTypes: true })
       .filter((entry) => entry.isFile())
       .map((entry) =>
@@ -76,7 +76,7 @@ describe("packAgentSkill", () => {
       );
     expect(files).toContain("SKILL.md");
     for (const file of files) {
-      const packed = entries[`flare-stack-blog/${file}`];
+      const packed = entries[`StarTrek-blog/${file}`];
       expect(packed, file).toBeDefined();
       expect(
         Buffer.from(packed!).equals(readFileSync(path.join(dir, file))),

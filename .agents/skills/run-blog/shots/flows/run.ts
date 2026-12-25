@@ -72,7 +72,7 @@ const pathOf = (page: Page) => {
 const isLocal = (base: URL) =>
   /^(localhost|127\.0\.0\.1|\[::1\]|.+\.localhost)$/.test(base.hostname);
 
-/** `url` and `api_key` of a `config.toml` of the flare-stack-blog skill. */
+/** `url` and `api_key` of a `config.toml` of the StarTrek-blog skill. */
 function readKeyFile(file: string, fail: Deps["fail"]) {
   let text: string;
   try {

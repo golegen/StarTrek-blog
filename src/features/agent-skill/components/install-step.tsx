@@ -4,8 +4,8 @@ import { CopyLine } from "./copy-line";
 
 /** The skill zip the build packs and this Worker serves (scripts/vite-agent-skill-zip.ts). */
 const AGENT_SKILL_URL = "/agent-skill.zip";
-const AGENT_SKILL_FILE_NAME = `flare-stack-blog-skills-v${__APP_VERSION__}.zip`;
-const AGENT_SKILL_INSTALL_COMMAND = `npx skills add https://github.com/du2333/flare-stack-blog/tree/v${__APP_VERSION__}/.agents/skills/flare-stack-blog -g`;
+const AGENT_SKILL_FILE_NAME = `StarTrek-blog-skills-v${__APP_VERSION__}.zip`;
+const AGENT_SKILL_INSTALL_COMMAND = `npx skills add https://github.com/the-shop/mitnc/tree/v${__APP_VERSION__}/.agents/skills/StarTrek-blog -g`;
 
 export function InstallStep() {
   const download = (

@@ -167,7 +167,7 @@ it("shows the install command with a copy button and the same-origin zip link na
   await flush();
   const command = document.querySelector("code");
   expect(command?.textContent).toBe(
-    `npx skills add https://github.com/du2333/flare-stack-blog/tree/v${__APP_VERSION__}/.agents/skills/flare-stack-blog -g`,
+    `npx skills add https://github.com/the-shop/mitnc/tree/v${__APP_VERSION__}/.agents/skills/StarTrek-blog -g`,
   );
   expect(
     screen.getAllByRole("button", { name: m.common_copy_code() }),
@@ -177,7 +177,7 @@ it("shows the install command with a copy button and the same-origin zip link na
   });
   expect(download.getAttribute("href")).toBe("/agent-skill.zip");
   expect(download.getAttribute("download")).toBe(
-    `flare-stack-blog-skills-v${__APP_VERSION__}.zip`,
+    `StarTrek-blog-skills-v${__APP_VERSION__}.zip`,
   );
   expect(download.getAttribute("target")).toBeNull();
 });
@@ -233,7 +233,7 @@ it("generates a code and shows the sentence for the agent with the configured do
   expect(pairing.generate).toHaveBeenCalledTimes(1);
   expect(
     screen.getByText(
-      "使用 flare-stack-blog skill 连接 https://blog.example.com，配对码：ABCD-EFGH",
+      "使用 StarTrek-blog skill 连接 https://blog.example.com，配对码：ABCD-EFGH",
     ),
   ).toBeTruthy();
   expect(

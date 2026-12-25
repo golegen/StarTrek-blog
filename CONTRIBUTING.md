@@ -1,6 +1,6 @@
 # 贡献指南
 
-感谢你对 Flare Stack Blog 的关注与支持！无论是一处文档错别字修正、界面文案润色，还是新功能特性与 Bug 修复，我们都非常欢迎社区贡献。
+感谢你对 StarTrek Blog 的关注与支持！无论是一处文档错别字修正、界面文案润色，还是新功能特性与 Bug 修复，我们都非常欢迎社区贡献。
 
 开始前请先阅读 [README.md](./README.md) 完成本地开发环境搭建。
 
@@ -47,5 +47,5 @@
 ## 社区与交流
 
 如果你有新的构想或遇到疑问，欢迎通过以下渠道交流：
-- 提出 [GitHub Issue](https://github.com/du2333/flare-stack-blog/issues)
+- 提出 [GitHub Issue](https://github.com/the-shop/mitnc/issues)
 - 加入 [Telegram 交流群](https://t.me/+vWuQYybv1kgxMDkx)

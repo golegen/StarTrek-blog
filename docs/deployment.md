@@ -1,4 +1,4 @@
-# 部署 Flare Stack Blog
+# 部署 StarTrek Blog
 
 通过 **GitHub + Cloudflare Workers Builds**，在浏览器中完成博客部署，并使用自己的域名访问和管理博客。
 
@@ -25,13 +25,13 @@
 
 ### 1. Fork 仓库
 
-打开 [du2333/flare-stack-blog](https://github.com/du2333/flare-stack-blog)，点击右上角 **Fork**。
+打开 [the-shop/mitnc](https://github.com/the-shop/mitnc)，点击右上角 **Fork**。
 
 ![GitHub 仓库右上角的 Fork 入口](./assets/deployment/01-fork.png)
 
-在创建页面中，Owner 选择自己的 GitHub 账号，仓库名保留 `flare-stack-blog`，勾选 **Copy the main branch only**，点击 **Create fork**。
+在创建页面中，Owner 选择自己的 GitHub 账号，仓库名保留 `StarTrek-blog`，勾选 **Copy the main branch only**，点击 **Create fork**。
 
-创建后会进入 `github.com/你的用户名/flare-stack-blog`，后续使用这份仓库部署。
+创建后会进入 `github.com/你的用户名/StarTrek-blog`，后续使用这份仓库部署。
 
 ### 2. 准备两份变量清单
 
@@ -90,7 +90,7 @@ Array.from(crypto.getRandomValues(new Uint8Array(32)), (n) =>
 
 | 表单项 | 填写内容 |
 | --- | --- |
-| Application name | 自己的博客名称，例如 `Flare Stack Blog` |
+| Application name | 自己的博客名称，例如 `StarTrek Blog` |
 | Homepage URL | `https://blog.example.com` |
 | Application description | 可留空 |
 | Redirect URI / Authorization callback URL | `https://blog.example.com/api/auth/callback/github` |
@@ -160,7 +160,7 @@ Array.from(crypto.getRandomValues(new Uint8Array(32)), (n) =>
 
 ![创建 Worker 应用，选择 Continue with GitHub](./assets/deployment/09-workers-github.png)
 
-首次连接时，按页面提示授权 Cloudflare 访问你的 Fork 仓库。然后选择自己的 GitHub 账号，搜索 `flare-stack-blog`，选中仓库并点击 **Next**。
+首次连接时，按页面提示授权 Cloudflare 访问你的 Fork 仓库。然后选择自己的 GitHub 账号，搜索 `StarTrek-blog`，选中仓库并点击 **Next**。
 
 #### 填写构建设置
 
@@ -215,7 +215,7 @@ Array.from(crypto.getRandomValues(new Uint8Array(32)), (n) =>
 
 ### 7. 以后如何更新
 
-上游有新代码时，先阅读 [更新说明](https://github.com/du2333/flare-stack-blog/releases)，然后：
+上游有新代码时，先阅读 [更新说明](https://github.com/the-shop/mitnc/releases)，然后：
 
 1. 打开**自己的 Fork 仓库**，切换到 Cloudflare 监听的生产分支，本文为 `main`。
 2. 点击文件列表上方的 **Sync fork → Update branch**，将上游更新同步到自己的仓库。

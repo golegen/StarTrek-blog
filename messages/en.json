@@ -1349,7 +1349,7 @@
   "agent_skill_pair_generate": "Generate pairing code",
   "agent_skill_pair_regenerate": "Regenerate",
   "agent_skill_pair_cancel": "Cancel",
-  "agent_skill_pair_prompt": "Use the flare-stack-blog skill to connect to {site}. Pairing code: {code}",
+  "agent_skill_pair_prompt": "Use the StarTrek-blog skill to connect to {site}. Pairing code: {code}",
   "agent_skill_pair_copy": "Copy this sentence",
   "agent_skill_pair_copied": "Sentence copied",
   "agent_skill_pair_code_hidden": "The pairing code is shown only when it is generated. Regenerate to get a new one.",

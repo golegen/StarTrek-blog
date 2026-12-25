@@ -1,8 +1,8 @@
 {
-  "name": "flare-stack-blog",
+  "name": "StarTrek-blog",
   "version": "3.17.0",
   "private": true,
-  "license": "GPL-3.0-only",
+  "license": "BY-NC-SA-NOCLAUDE-1.0",
   "author": {
     "name": "akuang",
     "email": "kuangdadu@gmail.com",
@@ -10,7 +10,7 @@
   },
   "type": "module",
   "scripts": {
-    "dev": "vite dev --port 3000",
+    "dev": "vite dev --port 3010",
     "build": "bun run orpc:contract && cf build && bun scripts/ssr-chunk-graph.ts .cloudflare/output/v0/workers/default/bundle",
     "deploy": "bun scripts/deploy-preflight.ts && cf d1 migrations apply \"$D1_DATABASE_ID\" && cf deploy --prebuilt --force --tag \"v$npm_package_version\"",
     "test": "vitest run",
@@ -87,6 +87,7 @@
     "@tiptap/static-renderer": "^3.20.0",
     "@tiptap/suggestion": "^3.31.4",
     "better-auth": "1.7.6",
+    "cloudflare": "5.2.0",
     "clsx": "^2.1.1",
     "diff": "^9.0.0",
     "drizzle-orm": "^0.45.3",

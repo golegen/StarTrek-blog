@@ -193,7 +193,7 @@ describe("the index", () => {
   it("states the revision of the Agent Skill the blog serves, and where", async () => {
     const { info } = await documentAt("/spec/index.json");
     expect(info.description).toContain(
-      `This blog serves revision ${skillRevision.revision} of the \`flare-stack-blog\` Agent Skill at \`/agent-skill.zip\``,
+      `This blog serves revision ${skillRevision.revision} of the \`StarTrek-blog\` Agent Skill at \`/agent-skill.zip\``,
     );
   });
 

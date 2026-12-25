@@ -9,7 +9,7 @@ import { openAPIHandler } from "./openapi-handler";
 // These checks keep it that way, so an API change never needs a Skill change.
 
 const skillDir = fileURLToPath(
-  new URL("../../../.agents/skills/flare-stack-blog/", import.meta.url),
+  new URL("../../../.agents/skills/StarTrek-blog/", import.meta.url),
 );
 
 function filesOf(dir: string): string[] {
@@ -66,7 +66,7 @@ describe("the Agent Skill", () => {
   it("is invoked by the model and ships no scripts", () => {
     expect(files).toEqual(["SKILL.md"]);
     const skill = markdown[0]!.text;
-    expect(skill).toMatch(/^---\nname: flare-stack-blog\ndescription: .+\n/);
+    expect(skill).toMatch(/^---\nname: StarTrek-blog\ndescription: .+\n/);
     expect(skill).not.toMatch(/disable-model-invocation/);
   });
 

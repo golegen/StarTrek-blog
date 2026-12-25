@@ -52,7 +52,7 @@ const REQUIRED: Array<
   },
 ];
 
-export const CONFIG_FILE = "~/.config/flare-stack-blog/rehearsal.toml";
+export const CONFIG_FILE = "~/.config/StarTrek-blog/rehearsal.toml";
 
 /** The branches a rehearsal must never overwrite, wherever the fork's remote points. */
 const PROTECTED_BRANCHES = ["main", "master", "dev"];

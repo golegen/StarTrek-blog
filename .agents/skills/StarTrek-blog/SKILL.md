@@ -1,17 +1,17 @@
 ---
-name: flare-stack-blog
-description: Manage a Flare Stack Blog over its HTTP API with an Admin API Key. Use to connect a blog and its key, and for any change to or question about its posts, moments, categories, tags, media and publishing, and, when asked for exactly that, its site settings such as the Theme and the navigation.
+name: StarTrek-blog
+description: Manage a StarTrek Blog over its HTTP API with an Admin API Key. Use to connect a blog and its key, and for any change to or question about its posts, moments, categories, tags, media and publishing, and, when asked for exactly that, its site settings such as the Theme and the navigation.
 ---
 
-# Manage a Flare Stack Blog
+# Manage a StarTrek Blog
 
-This Skill serves any Flare Stack Blog. Each blog describes itself at run time: its OpenAPI document gives every path, parameter, field, error and the API-wide rules. This Skill holds only what the document cannot: how to connect, the order of work, and the rules. Take every shape from the live document, never from memory or from another blog.
+This Skill serves any StarTrek Blog. Each blog describes itself at run time: its OpenAPI document gives every path, parameter, field, error and the API-wide rules. This Skill holds only what the document cannot: how to connect, the order of work, and the rules. Take every shape from the live document, never from memory or from another blog.
 
 The human's instruction authorizes the work. Ask only for intent that is missing or ambiguous (which Post, what change, draft or published); decide wording yourself when it is delegated. When the target already matches the request, write nothing.
 
 ## 1. Connect
 
-The blog and its key live in `$XDG_CONFIG_HOME/flare-stack-blog/config.toml` (`~/.config/flare-stack-blog/config.toml` when `XDG_CONFIG_HOME` is unset):
+The blog and its key live in `$XDG_CONFIG_HOME/StarTrek-blog/config.toml` (`~/.config/StarTrek-blog/config.toml` when `XDG_CONFIG_HOME` is unset):
 
 ```toml
 url = "https://blog.example.com"
@@ -92,8 +92,8 @@ This copy is revision 2 of the Skill. A blog's description states the revision i
 
 When the human agrees:
 
-1. Download the zip from the configured origin into the working directory, without the key, and unpack it. It holds one folder, `flare-stack-blog`.
-2. Check the unpacked `SKILL.md`: its frontmatter names `flare-stack-blog`, and it states the revision the description stated. When either fails, keep this copy and tell the human what the zip held.
+1. Download the zip from the configured origin into the working directory, without the key, and unpack it. It holds one folder, `StarTrek-blog`.
+2. Check the unpacked `SKILL.md`: its frontmatter names `StarTrek-blog`, and it states the revision the description stated. When either fails, keep this copy and tell the human what the zip held.
 3. Make the folder this `SKILL.md` was loaded from match the unpacked folder: write each unpacked file into it, and delete the files the unpacked folder lacks.
 4. Read the new `SKILL.md` and follow it from here on, this task included.
 
